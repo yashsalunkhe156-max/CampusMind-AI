@@ -73,7 +73,7 @@ CampusMind-AI/
 
 ## Developer
 
-**Ritika Singh**
+**Yash Salunkhe**
 B.Tech, Electronics and Telecommunication Engineering
 Pimpri Chinchwad College of Engineering (PCCOE)
 
